@@ -1,10 +1,11 @@
+import os
 import threading
 import pyaudio
 
 from deepgram import DeepgramClient
 from deepgram.core.events import EventType
 
-DEEPGRAM_API_KEY = "1e9a8fc19cb1b76e5a866f0bec7a8dc08b15746d"
+DEEPGRAM_API_KEY = os.environ["DEEPGRAM_API_KEY"]
 
 # Audio settings for microphone
 RATE = 16000
